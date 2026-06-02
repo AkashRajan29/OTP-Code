@@ -2,6 +2,7 @@ For your OTP Verification UI Project, here are the GitHub project descriptions a
 This project is a modern OTP (One-Time Password) Verification page designed to simulate the authentication process used in web and mobile applications. 
 The interface allows users to enter verification codes, validate user input, and request OTP resends. 
 The project focuses on user-friendly design, responsive layouts, and secure authentication workflow concepts commonly used in login and registration system
+<img width="591" height="681" alt="image" src="https://github.com/user-attachments/assets/c02bcafb-e46b-460a-8325-5f02cb1c469d" />
 
 Key Features :
 
